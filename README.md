@@ -1,88 +1,118 @@
-# 🚀 Automated Lead Management Workflow  
+# 🚀 AI Lead Management System
 
-## 📽️ Demo Video  
-[🎥 Watch Project Demo](https://drive.google.com/file/d/1l08zfqI0nfJC6G3vGIUM3MHwmaF1oGW9/view?usp=sharing)  
+## 📌 Overview
 
----
+The **AI Lead Management System** is an automated lead management workflow built using **n8n, REST APIs, Google Sheets, and CRM tools**.
 
-## 🚀 Overview  
-This project is an automated lead management system built using workflow automation tools. It captures, processes, organizes, and follows up on leads without manual intervention, improving efficiency and accuracy in lead handling.  
+The system helps automate the process of collecting leads, processing and organizing lead information, categorizing leads, sending notifications, and tracking follow-ups.
 
----
+## 🎥 Project Demo
 
-## 🔍 How the System Works  
+[▶️ Watch the AI Lead Management System Demo](https://youtu.be/yR75TpmJelM)
 
-### 1️⃣ Lead Enters the System  
-A form submission triggers the workflow instantly, capturing all lead details automatically.  
+## ✨ Key Features
 
-### 2️⃣ Data Processing & Validation  
-The workflow validates and cleans the data to ensure accuracy and completeness.  
+- Automated lead collection
+- Lead data processing and validation
+- Google Sheets integration
+- CRM integration
+- Rule-based lead categorization
+- Lead status tracking
+- Automated notifications
+- Follow-up management
+- Reduced repetitive manual operations
 
-### 3️⃣ Lead Added to Google Sheets / CRM  
-Lead details are stored and updated in real time, eliminating manual data entry.  
+## 🔄 Workflow
 
-### 4️⃣ Automatic Lead Categorization  
-Leads are categorized based on predefined rules:  
-- New Lead  
-- High Priority  
-- Follow-Up Needed  
-- Not Relevant  
+The workflow follows these main steps:
 
-### 5️⃣ Instant Notifications  
-Automated email alerts are sent to the team, and optionally to the lead as acknowledgment.  
+**Lead Submission → Data Processing → Validation → Lead Categorization → Google Sheets / CRM → Notification → Follow-Up → Status Tracking**
 
-### 6️⃣ Follow-Up Automation  
-The system automatically handles:  
-- Follow-up emails  
-- Status updates  
-- Reminders  
-- Pipeline movement  
+### 1. Lead Collection
 
-### 7️⃣ Status Tracking  
-Each lead is tracked with real-time status updates such as:  
-- Contacted  
-- In Progress  
-- Closed  
-- Rejected  
+Leads are collected through a form or connected input source.
 
-### 8️⃣ End-to-End Visibility  
-The entire workflow is tracked automatically, ensuring faster response times and no missed leads.  
+### 2. Data Processing
 
----
+The workflow processes and validates the submitted lead information.
 
-## ⚡ Use Cases  
-- Lead management automation  
-- CRM workflow optimization  
-- Sales pipeline tracking  
-- Customer engagement systems  
+### 3. Lead Categorization
 
----
+Leads are categorized using predefined rules, such as:
 
-## 🛠️ Tech Stack  
-- Workflow Automation (n8n or similar)  
-- Google Sheets / CRM  
-- Email Integration  
-- Webhooks  
-- JSON  
+- New Lead
+- High Priority
+- Follow-Up Needed
+- Not Relevant
 
----
+### 4. Lead Management
 
-## 📚 Key Learnings  
-- Designing automated lead workflows  
-- Data validation and processing  
-- Integrating CRM and notification systems  
-- Building scalable automation pipelines  
-- Improving operational efficiency  
+Lead information is organized and managed using **Google Sheets and CRM systems**.
 
----
+### 5. Notifications
 
-## 🎯 Future Improvements  
-- AI-based lead scoring  
-- Integration with advanced CRM tools  
-- Dashboard for analytics and reporting  
-- Multi-channel notifications (WhatsApp, SMS)  
+Automated notifications can be triggered based on lead category or status.
 
----
+### 6. Follow-Up Tracking
 
-## 🙌 Conclusion  
-This project demonstrates how automation can streamline lead management by reducing manual effort, improving accuracy, and ensuring timely follow-ups for better business outcomes.  
+Lead progress can be tracked using statuses such as:
+
+- Contacted
+- In Progress
+- Closed
+- Rejected
+
+## 🛠️ Technologies Used
+
+- **n8n** – Workflow automation
+- **REST APIs** – System integrations
+- **Google Sheets** – Lead data management
+- **CRM** – Lead tracking and management
+- **Web Forms** – Lead collection
+- **JSON** – Data exchange and processing
+
+## 💡 Use Cases
+
+This workflow can be used for:
+
+- Sales lead management
+- Customer inquiries
+- Marketing campaigns
+- Business lead tracking
+- Automated follow-ups
+- CRM data organization
+
+## 📚 What I Learned
+
+Through this project, I gained practical experience with:
+
+- Building automation workflows using n8n
+- Connecting multiple applications through APIs
+- Processing and validating data
+- Working with Google Sheets integrations
+- Implementing rule-based workflow logic
+- Automating notifications and follow-ups
+- Managing lead status and workflow execution
+
+## 🔮 Future Improvements
+
+Possible improvements include:
+
+- AI-based lead scoring
+- Automated email personalization
+- Advanced CRM integrations
+- Lead analytics dashboard
+- Automatic follow-up scheduling
+- AI-powered lead qualification
+
+## 👨‍💻 Author
+
+**Tavutu Vishnuvardhan Reddy**
+
+- LinkedIn: https://linkedin.com/in/vishnuvardhanreddytavutu
+- GitHub: https://github.com/vishnuvardhanreddytavutu
+- Portfolio: https://vishnuvardhanreddytavutu.netlify.app/
+
+## 📌 Project Status
+
+**Completed – Demo Available**
